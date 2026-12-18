@@ -1,1 +1,1 @@
-# carrd-assets
+# cursor assets
